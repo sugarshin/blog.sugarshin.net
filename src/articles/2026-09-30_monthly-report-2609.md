@@ -41,4 +41,15 @@ ogp:
 
 ## Strava
 
-活動はありません。
+### Summary
+
+- **Total Activities**: 1
+- **Total Distance**: 5.60km
+- **Total Moving Time**: 51:15
+
+### Activities
+
+- **[Morning Run](https://www.strava.com/activities/20232060449)** (2026/09/19)
+  - Distance: 5.60km
+  - Time: 51:15
+  - Pace: 9:08/km
