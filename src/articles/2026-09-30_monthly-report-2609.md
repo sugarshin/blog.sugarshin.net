@@ -41,4 +41,15 @@ ogp:
 
 ## Strava
 
-活動はありません。
+### Summary
+
+- **Total Activities**: 1
+- **Total Distance**: 5.61km
+- **Total Moving Time**: 51:33
+
+### Activities
+
+- **朝のランニング** (2026/09/19)
+  - Distance: 5.61km
+  - Time: 51:33
+  - Pace: 9:12/km
