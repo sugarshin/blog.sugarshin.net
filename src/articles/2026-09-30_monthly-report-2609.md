@@ -49,7 +49,7 @@ ogp:
 
 ### Activities
 
-- **朝のランニング** (2026/09/19)
+- **[朝のランニング](https://www.strava.com/activities/20232060449)** (2026/09/19)
   - Distance: 5.61km
   - Time: 51:33
   - Pace: 9:12/km
